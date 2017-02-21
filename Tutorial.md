@@ -16,3 +16,15 @@
     (fact "redefine bar"
       (foo) => 2
       (provided (bar) => 2))
+
+### Tabular
+
+The tabular syntax is also supported.
+
+    (tabular "some table checks"
+      (fact "with simple substitutions"
+        (+ ?a ?b) => ?c)
+      ?a ?b ?c
+      1  2  3
+      2  4  6
+      3  4  7)
