@@ -10,12 +10,16 @@
 
 ### Provided
 
+Allows defining functional mocks, with validation that the function was called at least once.
+
     (defn bar [] 3)
     (defn foo [] (bar))
     
     (fact "redefine bar"
       (foo) => 2
       (provided (bar) => 2))
+
+Note: :times is not yet supported.
 
 ### Tabular
 
