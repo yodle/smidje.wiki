@@ -19,7 +19,7 @@ Allows defining functional mocks, with validation that the function was called a
       (foo) => 2
       (provided (bar) => 2))
 
-Note: :times is not yet supported.
+Note: `:times` is not yet supported.
 
 ### Tabular
 
